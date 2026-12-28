@@ -351,6 +351,72 @@ export const EXTERIOR = [
 ];
 export const DOCS = [
   {
+    "title": "Ресми құжаттар",
+    "kind": "Кәсіпорынның жарғысы (2023)",
+    "file": "docs/official/charter-2023.pdf",
+    "size": "5.4 МБ"
+  },
+  {
+    "title": "Ресми құжаттар",
+    "kind": "Заңды тұлғаны мемлекеттік қайта тіркеу туралы анықтама (19.09.2023)",
+    "file": "docs/official/registration-certificate-2023.pdf",
+    "size": "0.7 МБ"
+  },
+  {
+    "title": "Ресми құжаттар",
+    "kind": "Қызметтің басталуы туралы хабарлама № KZ11RVK00062854 (30.01.2025)",
+    "file": "docs/official/activity-notification-2025.pdf",
+    "size": "0.5 МБ"
+  },
+  {
+    "title": "Ресми құжаттар",
+    "kind": "Хабарламаны қабылдау талоны (30.01.2025)",
+    "file": "docs/official/activity-notification-receipt-2025.pdf",
+    "size": "0.4 МБ"
+  },
+  {
+    "title": "Ресми құжаттар",
+    "kind": "Медициналық қызметке лицензия және қосымшасы (16.04.2012)",
+    "file": "docs/official/medical-license-2012.pdf",
+    "size": "0.6 МБ"
+  },
+  {
+    "title": "Ресми құжаттар",
+    "kind": "Медициналық лицензияны қайта ресімдеу туралы өтініш (30.01.2025)",
+    "file": "docs/official/medical-license-reissue-application-2025.pdf",
+    "size": "0.5 МБ"
+  },
+  {
+    "title": "Ресми құжаттар",
+    "kind": "Санитариялық-эпидемиологиялық қорытынды № 385 (2014)",
+    "file": "docs/official/sanitary-conclusion-2014.pdf",
+    "size": "1.1 МБ"
+  },
+  {
+    "title": "Ресми құжаттар",
+    "kind": "Тұрақты жер пайдалану құқығын беретін акт (2011)",
+    "file": "docs/official/land-act-2011.pdf",
+    "size": "0.6 МБ"
+  },
+  {
+    "title": "Ресми құжаттар",
+    "kind": "Техникалық түгендеу іс қағазы, техникалық паспорт (17.10.2011)",
+    "file": "docs/official/technical-passport-2011.pdf",
+    "size": "4.6 МБ"
+  },
+  {
+    "title": "Ресми құжаттар",
+    "kind": "Мекенжай туралы анықтама (30.01.2025)",
+    "file": "docs/official/address-certificate-2025.pdf",
+    "size": "0.2 МБ"
+  },
+  {
+    "title": "Ресми құжаттар",
+    "kind": "Меңгерушіні тағайындау туралы бұйрықтар (2024)",
+    "file": "docs/official/head-appointment-orders-2024.pdf",
+    "size": "0.5 МБ"
+  },
+  {
     "title": "Іс-әрекет кестесі",
     "kind": "2024–2025",
     "file": "docs/is-areket-kestesi-2024-2025.pdf",
